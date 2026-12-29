@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="realistic — ten passes, one world, any engine" width="100%">
+</p>
+
 # /realistic — Photoreal Upgrade for Any Game
 
 A cross-agent skill that upgrades a 3D game's rendering to read as physically real **without changing its art direction, palette, or identity**. The motorcycle demo that inspired it is only the reference case: the same ten passes apply to a car, a character, a street, a crowd, a forest, a space station, or a top-down battlefield.
