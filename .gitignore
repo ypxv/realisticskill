@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local captures / ledgers produced while using the skill
+realistic-scan.md
+realistic-scan.json
+realistic-ledger.md

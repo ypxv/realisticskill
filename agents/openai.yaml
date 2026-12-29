@@ -1,0 +1,6 @@
+interface:
+  display_name: "Realistic"
+  short_description: "Photoreal rendering upgrade for any 3D game, any engine"
+  default_prompt: "Use $realistic to upgrade this game's rendering without changing its art direction, palette, or identity."
+policy:
+  allow_implicit_invocation: true
